@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "campo": { "command": "npx", "args": ["@campo-design/recipes", "mcp"] }
+  }
+}

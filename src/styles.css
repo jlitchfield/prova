@@ -1,0 +1,53 @@
+/* Campo's text styles name these fonts, but its packages don't include them. */
+@import "@fontsource/figtree/400.css";
+@import "@fontsource/figtree/500.css";
+@import "@fontsource/figtree/600.css";
+@import "@fontsource/figtree/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+
+/* Campo, in this order: tokens, themes, base styles, components. */
+@import "@campo-design/tokens/css";
+@import "@campo-design/tokens/css/theme-dark.css";
+@import "@campo-design/tokens/css/theme-white.css";
+@import "@campo-design/css";
+@import "@campo-design/webawesome/theme.css";
+
+/* The frame around every experiment. An experiment's own CSS goes in its folder. */
+.shell-header {
+  padding-block: var(--campo-spacing-inset-container);
+}
+
+.shell-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--campo-spacing-gap-flow);
+}
+
+.shell-theme {
+  inline-size: 12rem;
+}
+
+.shell-main {
+  padding-block: var(--campo-spacing-gap-section);
+}
+
+/* Blocks that follow each other, such as paragraphs or form fields. */
+.stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--campo-spacing-gap-flow);
+}
+
+.stack > * {
+  max-inline-size: var(--campo-layout-width-reading);
+}
+
+.experiment-list {
+  display: grid;
+  gap: var(--campo-spacing-gap-section);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
